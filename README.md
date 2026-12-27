@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="전위 표기법 변환. 스택을 직접 만들어 식을 바꾸기. Java" width="100%">
+</picture>
+
 # 전위 표기법 변환
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
